@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-21%2019-33-05.png" added="2024-12-21T14:03:05.257258Z" modified="2024-12-21T18:35:18.197658Z" visited="2024-12-21T14:03:05.257259Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-21T14:03:05.257260Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-21T14:04:09.111842Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-21T14:04:09.140928Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2024-12-21T18:35:17.811064Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2024-12-21T18:35:18.197656Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-22%2013-37-58.png" added="2024-12-22T08:07:58.966823Z" modified="2024-12-22T08:08:48.755033Z" visited="2024-12-22T08:07:58.966824Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-22T08:07:58.966825Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-22T08:08:48.742672Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-22T08:08:48.755029Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-22%2013-38-12.png" added="2024-12-22T08:08:12.605671Z" modified="2024-12-22T08:09:18.660424Z" visited="2024-12-22T08:08:12.605671Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-22T08:08:12.605673Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-22T08:09:18.650592Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-22T08:09:18.660422Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-23%2019-37-58.png" added="2024-12-23T14:07:58.921393Z" modified="2024-12-23T14:08:25.245601Z" visited="2024-12-23T14:07:58.921394Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-23T14:07:58.921395Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-23T14:08:25.217315Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-23T14:08:25.245595Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-23%2019-43-59.png" added="2024-12-23T14:13:59.175655Z" modified="2024-12-23T14:14:50.198621Z" visited="2024-12-23T14:13:59.175656Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-23T14:13:59.175658Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-23T14:14:50.186976Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-23T14:14:50.198619Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-23%2019-44-20.png" added="2024-12-23T14:14:20.256316Z" modified="2024-12-23T14:14:20.256320Z" visited="2024-12-23T14:14:20.256317Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-23T14:14:20.256318Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-23%2019-47-06.png" added="2024-12-23T14:17:06.478882Z" modified="2024-12-23T14:17:06.478886Z" visited="2024-12-23T14:17:06.478883Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-23T14:17:06.478884Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-25%2017-57-07.png" added="2024-12-25T12:27:07.084041Z" modified="2024-12-25T12:36:45.188729Z" visited="2024-12-25T12:27:07.084041Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-25T12:27:07.084044Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-25T12:36:45.174662Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-25T12:36:45.188726Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-26%2020-15-17.png" added="2024-12-26T14:45:17.120099Z" modified="2024-12-27T12:02:09.206542Z" visited="2024-12-26T14:45:17.120100Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-26T14:45:17.120101Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-26T14:45:30.008451Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-26T14:45:30.026088Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2024-12-27T12:02:08.853025Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2024-12-27T12:02:09.206541Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-26%2020-20-01.png" added="2024-12-26T14:50:01.763784Z" modified="2024-12-26T14:50:23.266613Z" visited="2024-12-26T14:50:01.763785Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-26T14:50:01.763786Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-26T14:50:23.256251Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-26T14:50:23.266611Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/eclipse-workspace" added="2024-12-27T10:33:15.552140Z" modified="2024-12-27T10:33:15.552145Z" visited="2024-12-27T10:33:15.552140Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="Eclipse" exec="&apos;Eclipse %u&apos;" modified="2024-12-27T10:33:15.552142Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-26%2020-13-14.png" added="2024-12-27T12:02:05.655180Z" modified="2024-12-27T12:02:06.050219Z" visited="2024-12-27T12:02:05.655181Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2024-12-27T12:02:05.655183Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2024-12-27T12:02:06.050217Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-27%2017-30-33.png" added="2024-12-27T12:02:22.243948Z" modified="2024-12-27T12:02:22.591519Z" visited="2024-12-27T12:02:22.243952Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2024-12-27T12:02:22.243956Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2024-12-27T12:02:22.591518Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-27%2017-30-51.png" added="2024-12-27T12:02:52.958683Z" modified="2024-12-27T12:02:56.359094Z" visited="2024-12-27T12:02:52.958684Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2024-12-27T12:02:52.958687Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2024-12-27T12:02:56.359074Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/003.png" added="2024-12-27T12:25:17.931588Z" modified="2024-12-27T12:25:17.944777Z" visited="2024-12-27T12:25:17.931589Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-27T12:25:17.931594Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-27T12:25:17.944775Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/004.png" added="2024-12-27T12:26:14.721981Z" modified="2024-12-27T12:26:14.733846Z" visited="2024-12-27T12:26:14.721982Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-27T12:26:14.721984Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-27T12:26:14.733844Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/001.png" added="2024-12-27T12:30:00.476164Z" modified="2024-12-27T13:47:33.279668Z" visited="2024-12-27T12:30:00.476167Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2024-12-27T13:47:23.498091Z" count="2"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2024-12-27T13:47:23.869186Z" count="2"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-27T13:47:33.267456Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-27T13:47:33.279666Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/002.png" added="2024-12-27T12:30:03.950975Z" modified="2024-12-27T12:31:59.506403Z" visited="2024-12-27T12:30:03.950976Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2024-12-27T12:30:59.689297Z" count="2"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2024-12-27T12:31:00.065970Z" count="2"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-27T12:31:59.488761Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-27T12:31:59.506401Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-27%2019-20-44.png" added="2024-12-27T13:50:44.597126Z" modified="2024-12-27T13:50:44.597130Z" visited="2024-12-27T13:50:44.597126Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-27T13:50:44.597128Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/005.png" added="2024-12-27T13:51:18.609997Z" modified="2024-12-27T13:51:18.632739Z" visited="2024-12-27T13:51:18.609999Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-27T13:51:18.610003Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-27T13:51:18.632738Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-27%2020-32-19.png" added="2024-12-27T15:02:19.648387Z" modified="2024-12-27T15:03:46.960228Z" visited="2024-12-27T15:02:19.648389Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-27T15:02:19.648391Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2024-12-27T15:03:46.587401Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2024-12-27T15:03:46.960227Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/006.png" added="2024-12-27T15:05:04.371193Z" modified="2024-12-27T15:24:14.257451Z" visited="2024-12-27T15:05:04.371194Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-27T15:24:14.245906Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-27T15:24:14.257450Z" count="2"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2024-12-27T15:23:14.908131Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2024-12-27T15:23:15.278713Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-27%2020-51-22.png" added="2024-12-27T15:21:22.412766Z" modified="2024-12-27T15:21:22.412770Z" visited="2024-12-27T15:21:22.412767Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-27T15:21:22.412768Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/007.png" added="2024-12-27T15:22:11.763344Z" modified="2024-12-27T15:22:11.772043Z" visited="2024-12-27T15:22:11.763345Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-27T15:22:11.763347Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-27T15:22:11.772041Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-27%2020-53-40.png" added="2024-12-27T15:23:40.613593Z" modified="2024-12-27T15:23:40.613597Z" visited="2024-12-27T15:23:40.613594Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-27T15:23:40.613595Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-27%2021-25-26.png" added="2024-12-27T15:55:26.019300Z" modified="2024-12-27T15:55:26.019303Z" visited="2024-12-27T15:55:26.019300Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-27T15:55:26.019302Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-27%2021-26-02.png" added="2024-12-27T15:56:02.854199Z" modified="2024-12-27T15:56:02.854203Z" visited="2024-12-27T15:56:02.854199Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-27T15:56:02.854201Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/008.png" added="2024-12-27T15:56:46.703898Z" modified="2024-12-27T15:56:46.718665Z" visited="2024-12-27T15:56:46.703900Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-27T15:56:46.703903Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-27T15:56:46.718663Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/009.png" added="2024-12-27T15:56:57.265657Z" modified="2024-12-27T15:56:57.276481Z" visited="2024-12-27T15:56:57.265658Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2024-12-27T15:56:57.265661Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2024-12-27T15:56:57.276479Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/eclipse-workspace/prog2/src/prog2/BankAccount.java" added="2024-12-29T06:26:41.606425Z" modified="2024-12-29T06:26:41.606433Z" visited="2024-12-29T06:26:41.606426Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-java"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2024-12-29T06:26:41.606429Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-30%2016-47-58.png" added="2024-12-30T11:17:58.198036Z" modified="2024-12-30T11:19:47.464317Z" visited="2024-12-30T11:17:58.198037Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-30T11:17:58.198038Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2024-12-30T11:19:47.072104Z" count="2"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2024-12-30T11:19:47.464316Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-30%2016-50-31.png" added="2024-12-30T11:20:31.282984Z" modified="2024-12-30T11:20:31.282988Z" visited="2024-12-30T11:20:31.282984Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-30T11:20:31.282986Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/tani/Pictures/Screenshots/Screenshot%20from%202024-12-30%2016-50-48.png" added="2024-12-30T11:20:48.339105Z" modified="2024-12-30T11:20:48.339109Z" visited="2024-12-30T11:20:48.339105Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2024-12-30T11:20:48.339107Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

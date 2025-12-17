@@ -1,0 +1,2 @@
+{"timestamp":160194,"category":"nimbus_events","name":"validation_failed","extra":{"glean_timestamp":"1735549961030","reason":"invalid-feature","feature":"addAnImageInPDF","experiment":"add-an-image-to-pdf-with-alt-text-rollout"}}
+{"timestamp":189251,"category":"nimbus_events","name":"validation_failed","extra":{"glean_timestamp":"1735549990086","feature":"addAnImageInPDF","experiment":"add-an-image-to-pdf-with-alt-text-rollout","reason":"invalid-feature"}}

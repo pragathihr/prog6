@@ -1,0 +1,4 @@
+location.services.mozilla.com:HSTS	0	20078	1766342138165,1,0
+services.addons.thunderbird.net:HSTS	1	20083	1766767587813,1,0
+autoconfig.thunderbird.net:HSTS	1	20083	1766767588720,1,0
+start.thunderbird.net^partitionKey=%28http%2Cthunderbird.net%29:HSTS	1	20083	1766767588484,1,0

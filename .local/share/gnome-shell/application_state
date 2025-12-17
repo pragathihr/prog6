@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="shotwell.desktop" score="1" last-seen="1735300882"/>
+    <application id="org.gnome.Nautilus.desktop" score="78" last-seen="1735557593"/>
+    <application id="org.gnome.eog.desktop" score="0" last-seen="1735557590"/>
+    <application id="firefox_firefox.desktop" score="3496.270751953125" last-seen="1735557595"/>
+    <application id="org.gnome.Terminal.desktop" score="3979.057373046875" last-seen="1735557663"/>
+    <application id="org.gnome.gedit.desktop" score="0" last-seen="1735453604"/>
+    <application id="thunderbird.desktop" score="0" last-seen="1735231590"/>
+    <application id="yelp.desktop" score="0" last-seen="1735380901"/>
+    <application id="eclipse_eclipse.desktop" score="2296" last-seen="1735486698"/>
+    <application id="gnome-control-center.desktop" score="18809.671173095703" last-seen="1735378770"/>
+    <application id="libreoffice-writer.desktop" score="54.22900390625" last-seen="1735553248"/>
+    <application id="xdg-desktop-portal-gnome.desktop" score="0" last-seen="1735550013"/>
+  </context>
+</application-state>

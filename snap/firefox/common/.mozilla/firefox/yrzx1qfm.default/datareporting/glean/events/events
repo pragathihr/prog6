@@ -1,0 +1,6 @@
+{"timestamp":159525,"category":"webcompatreporting","name":"reason_dropdown","extra":{"setting":"required","glean_timestamp":"1735549960360"}}
+{"timestamp":160194,"category":"nimbus_events","name":"validation_failed","extra":{"glean_timestamp":"1735549961030","reason":"invalid-feature","feature":"addAnImageInPDF","experiment":"add-an-image-to-pdf-with-alt-text-rollout"}}
+{"timestamp":160195,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1735549961030"}}
+{"timestamp":189251,"category":"nimbus_events","name":"validation_failed","extra":{"glean_timestamp":"1735549990086","feature":"addAnImageInPDF","experiment":"add-an-image-to-pdf-with-alt-text-rollout","reason":"invalid-feature"}}
+{"timestamp":189251,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1735549990086"}}
+{"timestamp":2653252,"category":"urlbar","name":"engagement","extra":{"sap":"urlbar_newtab","groups":"heuristic,search_history,general,general,general","search_engine_default_id":"google-ubuntu-sn","selected_result":"history","selected_position":"3","engagement_type":"click","n_words":"1","n_chars":"4","results":"search_engine,search_history,history,history,history","interaction":"typed","provider":"Places","n_results":"5","search_mode":"","actions":"none,none,none,none,none","glean_timestamp":"1735552454087"}}

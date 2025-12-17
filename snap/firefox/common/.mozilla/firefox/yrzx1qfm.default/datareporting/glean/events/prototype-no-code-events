@@ -1,0 +1,2 @@
+{"timestamp":7864120,"category":"browser.usage","name":"interaction","extra":{"source":"tabs-bar","flow_id":"{ad37133f-ed88-4ac2-af24-773dac2169da}","glean_timestamp":"1735557664955","widget_id":"tabs-newtab-button"},"execution_counter":28}
+{"timestamp":7903450,"category":"browser.usage","name":"interaction","extra":{"source":"nav-bar","widget_id":"back-button","flow_id":"{ad37133f-ed88-4ac2-af24-773dac2169da}","glean_timestamp":"1735557704285"},"execution_counter":28}
